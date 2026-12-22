@@ -28,7 +28,7 @@ Hago aplicaciones web a medida con TypeScript, de la base de datos a la interfaz
       <a href="https://github.com/maurolores92/vps-monitor"><img src="https://raw.githubusercontent.com/maurolores92/vps-monitor/main/docs/seguridad.png" alt="Mapa de VPS Monitor con el origen de los ataques"></a>
       <h3><a href="https://github.com/maurolores92/vps-monitor">VPS Monitor</a></h3>
       <p>Vigila un servidor con Docker: consumo por proyecto, intentos de ataque, bases de datos y alertas por WhatsApp.</p>
-      <p>React, Node.js, Socket.IO, Docker</p>
+      <p>React, Node.js, Socket.IO, Docker · <a href="https://vps-monitor-livid.vercel.app">Demo</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/maurolores92/ai-pdf-summarizer"><img src="https://raw.githubusercontent.com/maurolores92/ai-pdf-summarizer/main/docs/landing.png" alt="Pantalla de inicio de PDF Summarizer"></a>
