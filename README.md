@@ -14,13 +14,13 @@ Hago aplicaciones web a medida con TypeScript, de la base de datos a la interfaz
       <a href="https://github.com/maurolores92/kanban-board-front"><img src="https://raw.githubusercontent.com/maurolores92/kanban-board-front/main/docs/tablero-oscuro.png" alt="Tablero Kanban en modo oscuro"></a>
       <h3><a href="https://github.com/maurolores92/kanban-board-front">Kanban Board</a></h3>
       <p>Tableros para equipos con cambios en tiempo real, permisos por rol y un modo demo que funciona sin backend.</p>
-      <p>Next.js, NestJS, PostgreSQL, Socket.IO · <a href="https://github.com/maurolores92/kanban-board-back">API</a></p>
+      <p>Next.js, NestJS, PostgreSQL, Socket.IO · <a href="https://github.com/maurolores92/kanban-board-back">API</a> · <a href="https://kanban-board-front-wheat.vercel.app">Demo</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/maurolores92/rbac-auth-system-front"><img src="https://raw.githubusercontent.com/maurolores92/rbac-auth-system-front/main/docs/roles.png" alt="Pantalla de roles y permisos"></a>
       <h3><a href="https://github.com/maurolores92/rbac-auth-system-front">RBAC Auth</a></h3>
       <p>Usuarios, roles a medida y auditoría para sistemas con varios equipos, con sesiones que se pueden cerrar a distancia.</p>
-      <p>Next.js, NestJS, PostgreSQL · <a href="https://github.com/maurolores92/rbac-auth-system-backend">API</a></p>
+      <p>Next.js, NestJS, PostgreSQL · <a href="https://github.com/maurolores92/rbac-auth-system-backend">API</a> · <a href="https://rbac-auth-system-front.vercel.app">Demo</a></p>
     </td>
   </tr>
   <tr>
