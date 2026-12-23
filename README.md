@@ -48,7 +48,7 @@ Hago aplicaciones web a medida con TypeScript, de la base de datos a la interfaz
       <a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-frontend"><img src="https://raw.githubusercontent.com/maurolores92/multitenant-whatsapp-ai-helpdesk-frontend/main/docs/panel.png" alt="Panel de Soporte Técnico con chats y tickets"></a>
       <h3><a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-frontend">WhatsApp Helpdesk</a></h3>
       <p>Atención por WhatsApp con IA que responde, crea tickets y deriva a una persona cuando hace falta.</p>
-      <p>Next.js, NestJS, PostgreSQL, WhatsApp Cloud API · <a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-backend">API</a></p>
+      <p>Next.js, NestJS, PostgreSQL, WhatsApp Cloud API · <a href="https://whatsapp-ai-helpdesk.vercel.app">Demo</a> · <a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-backend">API</a></p>
     </td>
   </tr>
   <tr>
