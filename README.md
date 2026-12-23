@@ -62,7 +62,7 @@ Hago aplicaciones web a medida con TypeScript, de la base de datos a la interfaz
       <a href="https://github.com/maurolores92/ai-post-generator"><img src="https://raw.githubusercontent.com/maurolores92/ai-post-generator/main/docs/screenshot.png" alt="Pantalla de inicio de AI Post Generator"></a>
       <h3><a href="https://github.com/maurolores92/ai-post-generator">AI Post Generator</a></h3>
       <p>Escribe publicaciones para LinkedIn, X, Instagram y Facebook según el tono y el límite de cada red.</p>
-      <p>Next.js, Material UI, Groq</p>
+      <p>Next.js, Material UI, Groq · <a href="https://ai-post-generator-zeta.vercel.app">Demo</a></p>
     </td>
   </tr>
 </table>
