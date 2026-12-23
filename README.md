@@ -51,6 +51,20 @@ Hago aplicaciones web a medida con TypeScript, de la base de datos a la interfaz
       <p>Next.js, NestJS, PostgreSQL, WhatsApp Cloud API · <a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-backend">API</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maurolores92/smart-crm-platform-front"><img src="https://raw.githubusercontent.com/maurolores92/smart-crm-platform-front/main/docs/pipeline.png" alt="Pipeline de Smart CRM con oportunidades por etapa"></a>
+      <h3><a href="https://github.com/maurolores92/smart-crm-platform-front">Smart CRM</a></h3>
+      <p>Seguimiento de oportunidades de venta en un tablero, con notas, reuniones y tareas.</p>
+      <p>Next.js, NestJS, PostgreSQL · <a href="https://smart-crm-platform-front.vercel.app">Demo</a> · <a href="https://github.com/maurolores92/smart-crm-platform-back">API</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maurolores92/ai-post-generator"><img src="https://raw.githubusercontent.com/maurolores92/ai-post-generator/main/docs/screenshot.png" alt="Pantalla de inicio de AI Post Generator"></a>
+      <h3><a href="https://github.com/maurolores92/ai-post-generator">AI Post Generator</a></h3>
+      <p>Escribe publicaciones para LinkedIn, X, Instagram y Facebook según el tono y el límite de cada red.</p>
+      <p>Next.js, Material UI, Groq</p>
+    </td>
+  </tr>
 </table>
 
 ## Con qué trabajo
