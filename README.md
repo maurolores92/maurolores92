@@ -34,7 +34,21 @@ Hago aplicaciones web a medida con TypeScript, de la base de datos a la interfaz
       <a href="https://github.com/maurolores92/ai-pdf-summarizer"><img src="https://raw.githubusercontent.com/maurolores92/ai-pdf-summarizer/main/docs/landing.png" alt="Pantalla de inicio de PDF Summarizer"></a>
       <h3><a href="https://github.com/maurolores92/ai-pdf-summarizer">PDF Summarizer</a></h3>
       <p>Resume documentos y responde preguntas con citas que abren la página de donde sale cada dato.</p>
-      <p>Next.js, Tailwind CSS, PDF.js, Groq</p>
+      <p>Next.js, Tailwind CSS, PDF.js, Groq · <a href="https://ai-pdf-summarizer-one-omega.vercel.app">Demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maurolores92/ai-cv-analyzer"><img src="https://raw.githubusercontent.com/maurolores92/ai-cv-analyzer/main/docs/landing.png" alt="Pantalla de inicio de CV Analyzer"></a>
+      <h3><a href="https://github.com/maurolores92/ai-cv-analyzer">CV Analyzer</a></h3>
+      <p>Marca las correcciones sobre el PDF del propio CV, le pone un puntaje y propone cómo reescribir cada parte.</p>
+      <p>Next.js, Tailwind CSS, Groq · <a href="https://ai-cv-analyzer-blue.vercel.app">Demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-frontend"><img src="https://raw.githubusercontent.com/maurolores92/multitenant-whatsapp-ai-helpdesk-frontend/main/docs/panel.png" alt="Panel de Soporte Técnico con chats y tickets"></a>
+      <h3><a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-frontend">WhatsApp Helpdesk</a></h3>
+      <p>Atención por WhatsApp con IA que responde, crea tickets y deriva a una persona cuando hace falta.</p>
+      <p>Next.js, NestJS, PostgreSQL, WhatsApp Cloud API · <a href="https://github.com/maurolores92/multitenant-whatsapp-ai-helpdesk-backend">API</a></p>
     </td>
   </tr>
 </table>
